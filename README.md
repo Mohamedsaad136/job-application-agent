@@ -35,8 +35,9 @@ Works for any software engineering track (backend, frontend, full-stack, DevOps/
 ## Prerequisites
 
 - **Git** (initialized repository with a `main` or `master` base branch)
-- **LaTeX** with `lualatex` (MiKTeX or TeX Live)
-- Optional (for automated checks): `pdftotext` and `pdfinfo` (Poppler), `pdftoppm`
+- **LaTeX Workshop** it's an extension on the IDM
+- **Perl** (https://strawberryperl.com/)
+- **MiKTeX** (https://miktex.org/download)
 
 📍( watch this video for installation )
 >> https://youtu.be/4lyHIQl4VM8?si=Bb56sPbN4TKjgjn1 
