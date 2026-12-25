@@ -1,0 +1,132 @@
+% !TeX program = lualatex
+%-------------------------
+% Entry-level Cover-letter Template in LaTeX
+% Made to go with "Entry-level Resume in laTeX" - here
+% Version - v1.0
+% Last Edits - October 5, 2021
+% Author : Jayesh Sanwal
+% Reach out to me on LinkedIn(/in/jsanwal), with any suggestions, ideas, issues, etc.
+%------------------------
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  STARTING HERE, DO NOT TOUCH ANYTHING 
+%%%%%%% --------------------------------------------------------------------------------------
+
+%%%% Define Document type
+\documentclass[11pt,a4paper]{article}
+\ifdefined\pdfvariable
+  \pdfvariable suppressoptionalinfo \numexpr1+2+4+8+16+32+64+128+256+512\relax
+\fi
+
+%%%% Include Packages
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+ \usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{csquotes}
+\usepackage{tabularx}
+\hypersetup{colorlinks=true,urlcolor=black}
+\usepackage[11pt]{moresize}
+\usepackage{setspace}
+\usepackage{fontspec}
+\usepackage[inline]{enumitem}
+\usepackage{ragged2e}
+\usepackage{anyfontsize}
+
+%%%% Set Margins
+\usepackage[margin=1cm]{geometry}
+
+%%%% Set Fonts
+\setmainfont[
+BoldFont=SourceSans3-Semibold.otf,
+ItalicFont=SourceSans3-RegularIt.otf
+]{SourceSans3-Regular.otf}
+
+%%%% Set Page Style
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{4.1pt}
+
+%%%% Set URL Style
+\urlstyle{same}
+
+%%%% Set Indentation
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+%%%% Set Secondary Color, Page Number Color, Footer Text
+\definecolor{UI_blue}{RGB}{32, 64, 151}
+\definecolor{HF_color}{RGB}{179, 179, 179}
+
+%%%% Set Heading Format
+\titleformat{\section}{
+\color{UI_blue} \scshape \raggedright \large 
+}{}{0em}{}[\vspace{-0.7cm} \hrulefill \vspace{-0.2cm}]
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  END OF "DO NOT TOUCH" REGION
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%% --------------------------------------------------------------------------------------
+
+
+
+\begin{document}
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  HEADER
+%%%%%%% --------------------------------------------------------------------------------------
+\begin{center}
+    {\Huge Your Full Name} \\
+    \vspace{0.15cm}
+    {\Large{Target Role / Title}} \\
+    \vspace{0.15cm}
+    \small +00 000 000 0000 $|$ \href{mailto:your.email@example.com}{your.email@example.com} $|$ \href{https://www.linkedin.com/in/your-handle}{\textcolor{blue}{linkedin.com/in/your-handle}} $|$ \href{https://github.com/your-username}{\textcolor{blue}{github.com/your-username}} \\
+
+\vspace{-0.15cm}
+{\color{UI_blue} \hrulefill}
+\end{center}
+
+\justify
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{9pt}
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  BODY
+%%%%%%% --------------------------------------------------------------------------------------
+
+Date: Month DD, YYYY \par \vspace{-0.1cm}
+Dear Company Name Hiring Team,
+
+Opening paragraph (3 to 5 lines): name the role and the company in the first sentence and give one honest reason from the job posting why this team interests you. Briefly state your background and the two strongest matches from your CV.
+
+Through projects, coursework, and practical labs, I built experience matching what you need:
+\begin{itemize}[leftmargin=1.5em, itemsep=3pt, topsep=0pt, parsep=0pt]
+    \item \textbf{Match 1 (Skill or Domain):} What you built or did, which tool or technology you used, and what it shows.
+    \item \textbf{Match 2 (Skill or Domain):} What you built or did, which tool or technology you used, and what it shows.
+    \item \textbf{Match 3 (Optional):} Another concrete example from your CV, such as teamwork, testing, deployment, or a relevant project.
+\end{itemize}
+
+Link paragraph (1 to 2 lines): connect your skills to what the team builds or maintains, using only details from the posting or the company's own site.
+
+Closing paragraph: note that you are available for an interview (online or in person) and ask about next steps.
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  SIGNATURE
+%%%%%%% --------------------------------------------------------------------------------------
+
+\vspace{0.3cm}
+\raggedright
+Sincerely, \\
+\textbf{Your Name}
+
+\end{document}

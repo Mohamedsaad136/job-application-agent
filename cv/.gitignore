@@ -1,0 +1,15 @@
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+*.bbl
+*.blg
+
+# Compiled PDFs are ignored by default on main/master.
+# On application branches, track them with: git add -f <file>.pdf
+*.pdf

@@ -1,0 +1,326 @@
+%-------------------------
+% Resume in Latex
+% Author : Harshibar
+% Based off of: https://github.com/jakeryang/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[table]{xcolor}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{microtype}
+
+% Font Awesome 5
+\usepackage{fontawesome5}
+
+% Fixed width font
+\usepackage[scale=0.90,lf]{FiraMono}
+
+% Colors
+\definecolor{light-grey}{gray}{0.83}
+\definecolor{dark-grey}{gray}{0.3}
+\definecolor{text-grey}{gray}{.08}
+
+\DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
+\DeclareTextFontCommand{\texteb}{\ebseries}
+
+% Custom underline
+\usepackage{contour}
+\usepackage[normalem]{ulem}
+\renewcommand{\ULdepth}{1.8pt}
+\contourlength{0.8pt}
+\newcommand{\myuline}[1]{%
+  \uline{\phantom{#1}}%
+  \llap{\contour{white}{#1}}%
+}
+
+% Custom font: Helvetica style
+\usepackage{tgheros}
+\renewcommand*\familydefault{\sfdefault}
+\usepackage[T1]{fontenc}
+
+% Page style
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\footskip}{10pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{0in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat {\section}{
+    \bfseries \vspace{2pt} \raggedright \large
+}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+
+%-------------------------
+% Custom commands
+
+\newcommand{\resumeItem}[1]{
+  \item[--]\small{
+    {#1 \vspace{-0.5pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\
+      \textit{#3} & {\color{dark-grey} \small #4}\\
+    \end{tabular*}\vspace{-4pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+      #1 & {\color{dark-grey}} \\
+    \end{tabular*}\vspace{-2pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{
+    \begin{itemize}[leftmargin=0in, label={}]
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+
+\color{text-grey}
+
+%-------------------------------------------
+%%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge Your Full Name} \\ \vspace{5pt}
+    \textbf{\Large Target Role / Title} \\ \vspace{5pt}
+
+    \small
+    \raisebox{0ex}{+}
+    \raisebox{-0.1ex}{\textls[30]{00 000 \space000 \space0000}}
+    \hspace{1pt} $|$
+    \hspace{1pt}
+    \textls[30]{your.email@example.com}
+    \hspace{1pt} $|$
+    \hspace{1pt}
+    \href{https://www.linkedin.com/in/your-handle}
+    {\textcolor{blue}{linkedin.com/in/your-handle}}
+    \hspace{1pt} $|$
+
+    \vspace{4pt}
+
+    \hspace{-20pt}
+    \href{https://github.com/your-username}
+    {\textcolor{blue}{github.com/your-username}}
+    \hspace{1pt} |
+    \hspace{1pt} {City, Country}
+    \\ \vspace{-3pt}
+\end{center}
+
+%-----------PROFESSIONAL SUMMARY-----------
+
+\section{Summary}
+
+{\small
+Brief 2--3 sentence summary of who you are, the role you are targeting, and your
+core strengths. Mention your main technologies and one or two concrete things
+you have built, configured, or solved.
+}
+
+
+%-----------EXPERIENCE-----------
+
+\section{Experience}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\makebox[\textwidth]{\textbf{Role / Program / Training Title}\hfill{\color{gray}\textit{Month YYYY -- Month YYYY}}}}{}
+\resumeItemListStart
+    \resumeItem{Action verb + tool or artifact + what you built, fixed, or configured.}
+    \resumeItem{Second bullet with concrete technical detail or real outcome (do not invent metrics).}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\makebox[\textwidth]{\textbf{Another Role / Internship / Training}\hfill{\color{gray}\textit{Month YYYY -- Month YYYY}}}}{}
+\resumeItemListStart
+    \resumeItem{Describe the main system, feature, or lab environment you worked on and the stack used.}
+    \resumeItem{Highlight a problem you debugged, automated, or collaborated on with a team.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------TECHNICAL SKILLS-----------
+
+\section{Technical Skills}
+
+\vspace{3pt}
+
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+
+    \textbf{Category 1 (e.g., Languages)}\\
+    Language 1, Language 2, Language 3
+
+    \vspace{6pt}
+
+    \textbf{Category 2 (e.g., Frameworks)}\\
+    Framework 1, Framework 2, Framework 3
+
+    \vspace{6pt}
+
+    \textbf{Category 3 (e.g., Cloud / DevOps)}\\
+    Tool 1, Tool 2, Tool 3
+
+    \vspace{6pt}
+
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.48\textwidth}
+
+    \textbf{Category 4 (e.g., Databases)}\\
+    Database 1, Database 2
+
+    \vspace{6pt}
+
+    \textbf{Category 5 (e.g., Tools \& VCS)}\\
+    Git, GitHub, Tool 3, Tool 4
+
+    \vspace{6pt}
+
+    \textbf{Category 6 (e.g., Concepts)}\\
+    Concept 1, Concept 2, Concept 3
+
+\end{minipage}
+
+
+\newpage
+
+%-----------PROJECTS-----------
+
+\section{Projects}
+
+\resumeSubHeadingListStart
+\resumeProjectHeading
+{{\textbf{Project Name 1}}
+{\color{gray}\small\ \href{https://github.com/your-username/project-1}{\textls[150]-- \textls[100]GitHub}}}
+{}
+\resumeItemListStart
+    \resumeItem{Built [what it is] using [tech stack]. Solved [specific problem] by [how you implemented it].}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{{\textbf{Project Name 2}}
+{\color{gray}\small\ \href{https://github.com/your-username/project-2}{\textls[150]-- \textls[100]GitHub}}}
+{}
+\resumeItemListStart
+    \resumeItem{Developed [feature or tool] with [technologies], covering [key technical detail].}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{{\textbf{Project Name 3}}
+{\color{gray}\small\ \href{https://github.com/your-username/project-3}{\textls[150]-- \textls[100]GitHub}}}
+{}
+\resumeItemListStart
+    \resumeItem{Created [project description] and implemented [testing, deployment, or core workflow].}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------CERTIFICATIONS & TRAINING-----------
+
+\section{Certifications \& Training}
+
+\resumeItemListStart
+  \setlength{\itemsep}{-3pt}\setlength{\parsep}{0pt}
+    \resumeItem{
+    \textbf{Certification or Training Name 1 -- Issuer}
+    {\color{gray}\small\ \href{https://example.com/credential-1}{\textls[150]-- Credential}}
+    }
+    \resumeItem{
+    \textbf{Certification or Training Name 2 -- Issuer}
+    {\color{gray}\small\ \href{https://example.com/credential-2}{\textls[150]-- Credential}}
+    }
+    \resumeItem{
+    \textbf{Certification or Training Name 3 -- Issuer}
+    {\color{gray}\small\ \href{https://example.com/credential-3}{\textls[150]-- Credential}}
+    }
+\resumeItemListEnd
+
+%-----------LANGUAGES-----------
+
+\section{Languages}
+\vspace{2pt}
+\begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+        \begin{tabular}{@{}ll}
+            \textbf{Language 1} & : Native proficiency \\[4pt]
+            \textbf{Language 2} & : Fluent (e.g., B2 / C1) \\[4pt]
+            \textbf{Language 3} & : Basic (e.g., A2) \\
+        \end{tabular}
+    }}
+\end{itemize}
+
+
+%-----------EDUCATION-----------
+
+\section{Education}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {University Name}{Expected Graduation: YYYY}
+    {\textup{Degree Title (e.g., B.Sc. in Computer Science)}}{}
+
+\resumeSubHeadingListEnd
+
+%-----------VOLUNTEERING-----------
+
+\section{Volunteering}
+
+\resumeSubHeadingListStart
+
+\resumeSubheading
+    {Organization Name -- Role Title}{}
+    {\small\parbox[t]{\textwidth}{\textup{Short concrete description of what you organized, built, or coordinated with the team.}}}{}
+
+\resumeSubHeadingListEnd
+
+
+%-------------------------------------------
+\end{document}
