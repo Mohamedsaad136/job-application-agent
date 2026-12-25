@@ -1,8 +1,20 @@
-# Job Application CV & Cover Letter Skill
+# Job Application CV & Cover Letter Agent Workflow
 
-A reusable LaTeX + AI agent workflow for tailoring your CV and writing a cover letter for one job application at a time, keeping both on a single git branch named after the company and role.
+A reusable LaTeX + AI agent workflow for tailoring your CV and writing a cover letter for one job application at a time, keeping both on a single git branch named after the company and role. Your repository ends up with multiple branches — one per application — while your local folder always holds one active CV and cover letter that you can edit or switch between branches at any time.
+
+Inside the repo is the **`job-application`** skill (`.agents/skills/job-application/SKILL.md`). Just invoke it (or mention `@SKILL.md` / `job-application`) with a job posting, company name, and role, and it runs the whole process for you.
 
 Works for any software engineering track (backend, frontend, full-stack, DevOps/cloud, mobile, data, QA, etc.) and auto-detects any `.tex` / `.pdf` filenames in `cv/`.
+
+## What the Skill Does
+
+- **Auto-detects your repo and files:** Finds the git root, base branch (`main` or `master`), and any `.tex` / `.pdf` filenames inside `cv/`.
+- **Stays strictly factual:** Only uses facts from your CV and what you tell it. Never invents employers, projects, tools, dates, or metrics — missing facts are marked with `[ADD: ...]` and asked directly.
+- **Enforces plain, concrete writing:** Checks against banned buzzwords, filler tails, em dashes, and repeated phrases using `plain-writing.md`, `cover-letter-style.md`, and your personal `avoid-list.md`.
+- **Compiles and runs ATS checks:** Compiles with `lualatex`, catches non-breaking hyphens (U+2011) that break ATS matching, checks text extraction order with `pdftotext`, verifies LaTeX special-character escaping, and ensures the cover letter fits on exactly one page.
+- **Reviews honestly before every commit:** Before each approval gate, reports keyword matches (before/after for the CV), quotes the three weakest lines, checks the 30-second read, and runs a diff check.
+- **Preps you for interviews:** At Gate 2, generates two likely interview questions for each main claim in your cover letter.
+- **Keeps Git clean and safe:** Works on a dedicated `<company>-<role>` branch per application, tracks both `.tex` and `.pdf` on that branch, never commits to `main`/`master`, and never pushes automatically.
 
 ## Structure
 
@@ -41,3 +53,4 @@ Works for any software engineering track (backend, frontend, full-stack, DevOps/
 4. **Step 3 — Cover Letter:** Writes a one-page cover letter strictly from the approved CV, compiles, verifies, and generates likely interview questions for each main claim.
 5. **Gate 2:** Waits for your explicit approval.
 6. **Step 4 — Commit Cover Letter:** Commits `<cover_letter>.tex` and `<cover_letter>.pdf` to the same branch. Nothing is ever pushed automatically.
+
