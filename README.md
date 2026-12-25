@@ -37,6 +37,7 @@ Works for any software engineering track (backend, frontend, full-stack, DevOps/
 - **Git** (initialized repository with a `main` or `master` base branch)
 - **LaTeX** with `lualatex` (MiKTeX or TeX Live)
 - Optional (for automated checks): `pdftotext` and `pdfinfo` (Poppler), `pdftoppm`
+
 📍( watch this video for installation )
 >> https://youtu.be/4lyHIQl4VM8?si=Bb56sPbN4TKjgjn1 
 
