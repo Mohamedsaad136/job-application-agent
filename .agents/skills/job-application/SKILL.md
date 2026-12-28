@@ -67,7 +67,7 @@ Research the company only to find one honest reason for "why this company", and 
 If the user explicitly says no cover letter is needed (e.g. "CV only"), skip Steps 3 and 4, show `git log --oneline <base-branch>..HEAD` and `git status --short`, and stop.
 
 1. Read the approved `<cv>.tex`, the job posting, `references/cover-letter-style.md`, `references/plain-writing.md`, and `references/avoid-list.md`.
-2. Edit the body of `<cover_letter>.tex` following the style guide and plain-writing rules. Replace `Date: \today` (or the date placeholder) with the fixed creation date (e.g., `Date: December 26, 2026`) so the date stays frozen on future recompiles. Every sentence must trace back to the approved CV or to something the user said.
+2. Edit the body of `<cover_letter>.tex` following the Classic letter layout (Sender block: Name, Location, Email, LinkedIn, GitHub, Phone; Date in `28th December 2026` ordinal format; optional Recipient block; bold Subject; Salutation; left-aligned paragraph Body with no bullets and selective bolding on key CV terms; plain-weight name-only Signature), the style guide, and plain-writing rules. Replace `Date: \today` (or the date placeholder) with the fixed creation date (e.g., `28th December 2026`) so the date stays frozen on future recompiles. Every sentence must trace back to the approved CV or to something the user said. Never invent missing optional fields; simply omit them and continue.
 3. Compile and verify (see Checks, including the cover letter checks).
 4. Run the Review (see below) on the letter.
 5. Show:
@@ -106,7 +106,14 @@ CV and cover letter (replace `<file>` with the detected `<cv>` or `<cover_letter
 - No non-breaking hyphens (U+2011). They break keyword matching in ATS:
   `Select-String -Path .\<file>.tex -Pattern ([string][char]0x2011)` must return nothing.
 - Text reads in the right order for an ATS: `pdftotext -layout <file>.pdf -` shows name, title, contacts, then the content, with no scrambled lines.
+- **Contact-parse check:** inspect the top lines of `pdftotext -layout <file>.pdf -` to confirm the **full phone number** (all digits intact; avoid `\raisebox`, `\textls`, or `\space` inside phone numbers) and confirm email, LinkedIn, and GitHub URLs are separated from `|` by real spaces (not glued like `|your.email@example.com`). Use `\enspace \textbar \enspace` in headers instead of `\hspace{1pt} $|$ \hspace{1pt}`.
+- **Bullet hygiene check (CV):**
+  - Start every Experience/Training/Project bullet with a **distinct** simple action verb (never repeat the same starting verb across bullets when a plain alternative fits, and never start with a tool label like `Docker: built...`; avoid inflated thesaurus words like `forged` or `fashioned`).
+  - Keep bullets concise (ideally 70--180 characters) with no semicolons (`;`).
+  - Keep ending punctuation consistent across all bullets (all ending with a period, or none).
+  - Do **not** add fake metrics, fake Work History, soft-skill buzzword stuffing, or fluff summary openers (like `enthusiastic`, `dedicated`, `accomplished`) just to satisfy generic online resume checkers.
 - LaTeX special characters in text are escaped: `\&`, `\%`, `\$`, `\#`, `\_`.
+- **Grammar, spelling, and tense check:** proofread the full document line by line for spelling, missing articles (`a`/`an`/`the`), parallel list phrasing, and consistent verb tenses (e.g., do not mix past and present tense in the same compound sentence). Report and fix errors without changing any fact.
 - Plain-writing check (run on the `.tex` file being compiled; fix any HARD FAIL before reaching a gate, and report WARNINGs in the Review). Note: `--` / en-dash (U+2013) for date ranges is allowed.
   ```powershell
   $lines = Get-Content ".\<file>.tex" | Where-Object { $_ -notmatch '^\s*%' }
@@ -124,9 +131,13 @@ CV and cover letter (replace `<file>` with the detected `<cv>` or `<cover_letter
   if ($tails) { $tails }
   ```
   - If a HARD FAIL comes from existing text on `<base-branch>` (not newly introduced): if it is only filler or a banned word, remove/rewrite it without changing any fact and flag the diff to the user; ask before editing only if removing it would change a fact or metric.
+  - For the CV, also verify `hands-on` does not appear in the Summary section (at most 1 occurrence elsewhere in the file).
 
 Cover letter only:
 - Exactly one page: `pdfinfo <cover_letter>.pdf | Select-String Pages`.
 - No "Lorem ipsum" and no `[ADD` left in the `.tex` or the extracted PDF text. If `[ADD` remains, do not reach Gate 2: ask the user for the missing fact.
+- **Field checklist (required vs. optional):**
+  - *Required (must be present):* Sender full name, sender email and phone (copied from the CV, appearing once at the top only), fixed **Date** in `DDth Month YYYY` ordinal format (never `\today`), bold **Subject** line (`Application for <Role>`), **Salutation** (`Dear <Name>,` or `Dear <Company> Hiring Team,`), **Body** (every sentence naming the concrete action taken and traced to the approved CV), and **Signature** (`Sincerely,` + plain-weight name only).
+  - *Optional (omit and continue if not available; never invent or block with `[ADD`):* sender postal street address (`City, Country` is enough), sender LinkedIn/GitHub URLs, the separate **Recipient block** above Subject (include only when a personal name, department, or street address is known; otherwise omit it and use `Dear <Company> Hiring Team,`), and job reference number in the Subject line.
 - The first sentence names the company and the role.
 - Contact details appear once in the header; the signature is the name only.

@@ -5,7 +5,7 @@ Read this before writing the cover letter. It works for any software track (back
 ## Length and shape
 
 - One page. Three to four short paragraphs, about 250 to 350 words.
-- Bullets are allowed for the two or three strongest matches with the posting.
+- Left-aligned paragraphs with no bullets and selective bolding on key CV terms (Classic letter layout).
 - Plain text only: no tables, columns, icons or images.
 
 ## Structure

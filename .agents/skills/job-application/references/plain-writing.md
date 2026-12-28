@@ -24,7 +24,7 @@ Write concrete, plain English that names what was built, used, or fixed. Avoid e
 5. **No unsupported adjectives:** Only use `secure`, `highly available`, or similar when the next words show how (e.g., "in a private subnet with security groups").
 6. **Vary sentence length:** Do not write every bullet with the exact same length and rhythm. Mix short bullets (8-12 words) with medium ones (15-22 words).
 7. **Orphan test:** If a bullet could be moved to another candidate's CV with no change, either remove it or replace it with `[ADD: specific detail]` and ask the user.
-8. **Repetition limits:** Keep `hands-on` and `structured` to at most **1 occurrence per file**.
+8. **Repetition limits:** Keep `hands-on` and `structured` to at most **1 occurrence per file**, and do not use `hands-on` in the CV summary.
 9. **No em dashes:** Never use `—` (U+2014) or `---` inside sentences. Date ranges use `--` (LaTeX en-dash), which is fine.
 
 ## Hard-fail banned words and phrases

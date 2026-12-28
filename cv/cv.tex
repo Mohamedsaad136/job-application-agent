@@ -31,6 +31,7 @@
 \definecolor{light-grey}{gray}{0.83}
 \definecolor{dark-grey}{gray}{0.3}
 \definecolor{text-grey}{gray}{.08}
+\definecolor{link-blue}{HTML}{2B5B84}
 
 \DeclareRobustCommand{\ebseries}{\fontseries{eb}\selectfont}
 \DeclareTextFontCommand{\texteb}{\ebseries}
@@ -128,28 +129,12 @@
 
 \begin{center}
     \textbf{\Huge Your Full Name} \\ \vspace{5pt}
-    \textbf{\Large Target Role / Title} \\ \vspace{5pt}
+    \textbf{\large Target Role / Title} \\ \vspace{5pt}
 
     \small
-    \raisebox{0ex}{+}
-    \raisebox{-0.1ex}{\textls[30]{00 000 \space000 \space0000}}
-    \hspace{1pt} $|$
-    \hspace{1pt}
-    \textls[30]{your.email@example.com}
-    \hspace{1pt} $|$
-    \hspace{1pt}
-    \href{https://www.linkedin.com/in/your-handle}
-    {\textcolor{blue}{linkedin.com/in/your-handle}}
-    \hspace{1pt} $|$
-
+    +00 000 000 0000 \enspace \textbar \enspace your.email@example.com \enspace \textbar \enspace \href{https://www.linkedin.com/in/your-handle}{\textcolor{link-blue}{linkedin.com/in/your-handle}} \\
     \vspace{4pt}
-
-    \hspace{-20pt}
-    \href{https://github.com/your-username}
-    {\textcolor{blue}{github.com/your-username}}
-    \hspace{1pt} |
-    \hspace{1pt} {City, Country}
-    \\ \vspace{-3pt}
+    \href{https://github.com/your-username}{\textcolor{link-blue}{github.com/your-username}} \enspace \textbar \enspace City, Country \\ \vspace{-3pt}
 \end{center}
 
 %-----------PROFESSIONAL SUMMARY-----------
@@ -228,8 +213,7 @@ you have built, configured, or solved.
 
 \end{minipage}
 
-
-\newpage
+\vspace{4pt}
 
 %-----------PROJECTS-----------
 
