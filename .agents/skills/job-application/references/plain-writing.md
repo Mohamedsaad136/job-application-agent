@@ -8,9 +8,11 @@ Write concrete, plain English that names what was built, used, or fixed. Avoid e
 
 ## Core rules
 
-1. **Bullet shape:** `Action verb + tool/artifact + what it did`.
-   - If there is no real metric, do **not** invent one. Say what was built, configured, or fixed instead.
+1. **Bullet shape:** `Action + Technology + Impact`.
+   - Prefer **real numbers** whenever the user has them (counts, time saved, team size, node/subnet count, etc.), and never invent a metric.
+   - When there is no real number, state the concrete technical outcome plainly (what changed, worked, or got prevented). **Vary the phrasing across bullets**; never reuse the same stock impact word or phrase across multiple bullets.
    - Example: "Built a REST API in Python with FastAPI and PostgreSQL to manage user permissions and audit logs."
+   - **Selective bolding (CV):** In the CV Summary, bold 3--5 key terms matching the target stack. Inside each Project bullet, bold the primary tool and concrete outcome (1--2 short spans max) so a recruiter catches them in a 15-second scan. Never over-bold.
 2. **Simple verbs:** Prefer `built`, `wrote`, `ran`, `fixed`, `automated`, `configured`, `set up`, `tested`, `debugged`, `simulated`.
    - Avoid inflated verbs: `leveraged`, `utilized`, `spearheaded`, `streamlined`, `orchestrated`.
 3. **No trailing filler tails:** Do not end bullets or sentences with:

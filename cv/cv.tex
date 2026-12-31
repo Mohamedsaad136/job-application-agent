@@ -60,11 +60,11 @@
 \setlength{\footskip}{10pt}
 
 % Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\oddsidemargin}{-0.62in}
 \addtolength{\evensidemargin}{0in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{1.0in}
+\addtolength{\textwidth}{1.24in}
+\addtolength{\topmargin}{-.73in}
+\addtolength{\textheight}{1.48in}
 
 \urlstyle{same}
 \raggedbottom
@@ -73,22 +73,21 @@
 
 % Sections formatting
 \titleformat {\section}{
-    \bfseries \vspace{2pt} \raggedright \large
-}{}{0em}{}[\color{light-grey} {\titlerule[2pt]} \vspace{-4pt}]
+    \bfseries \raggedright \large
+}{}{0em}{}[\color{light-grey} {\titlerule[1.5pt]}]
+\titlespacing*{\section}{0pt}{4pt}{2.5pt}
 
 %-------------------------
 % Custom commands
 
 \newcommand{\resumeItem}[1]{
-  \item[--]\small{
-    {#1 \vspace{-0.5pt}}
-  }
+  \item[--]{\small #1\par}
 }
 
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}\item
     \begin{tabular*}{\textwidth}[t]{l@{\extracolsep{\fill}}r}
-      \textbf{#1} & {\color{dark-grey}\small #2}\vspace{1pt}\\
+      \textbf{#1} & {\color{dark-grey}\small\textit{#2}}\vspace{1pt}\\
       \textit{#3} & {\color{dark-grey} \small #4}\\
     \end{tabular*}\vspace{-4pt}
 }
@@ -104,7 +103,7 @@
     \item
     \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
       #1 & {\color{dark-grey}} \\
-    \end{tabular*}\vspace{-2pt}
+    \end{tabular*}\vspace{-1pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
@@ -112,13 +111,14 @@
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{
-    \begin{itemize}[leftmargin=0in, label={}]
+    \begin{itemize}[leftmargin=0in, label={}, itemsep=1pt, topsep=0pt, parsep=0pt]
 }
-\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{0pt}}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{-2pt}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{1pt}}
 
 \color{text-grey}
+\renewcommand{\small}{\fontsize{9.5}{11.2}\selectfont}
 
 %-------------------------------------------
 %%%%%% RESUME STARTS HERE %%%%%%%%%%%%%%%%%%%
@@ -128,25 +128,34 @@
 %----------HEADING----------
 
 \begin{center}
-    \textbf{\Huge Your Full Name} \\ \vspace{5pt}
-    \textbf{\large Target Role / Title} \\ \vspace{5pt}
+    \textbf{\Huge Your Full Name} \\ \vspace{2pt}
+    \textbf{\large Target Role / Title} \\ \vspace{3pt}
 
     \small
     +00 000 000 0000 \enspace \textbar \enspace your.email@example.com \enspace \textbar \enspace \href{https://www.linkedin.com/in/your-handle}{\textcolor{link-blue}{linkedin.com/in/your-handle}} \\
-    \vspace{4pt}
-    \href{https://github.com/your-username}{\textcolor{link-blue}{github.com/your-username}} \enspace \textbar \enspace City, Country \\ \vspace{-3pt}
+    \vspace{2pt}
+    \href{https://github.com/your-username}{\textcolor{link-blue}{github.com/your-username}} \enspace \textbar \enspace City, Country \\ \vspace{-6pt}
 \end{center}
 
 %-----------PROFESSIONAL SUMMARY-----------
 
 \section{Summary}
-
+\vspace{2pt}
 {\small
-Brief 2--3 sentence summary of who you are, the role you are targeting, and your
-core strengths. Mention your main technologies and one or two concrete things
-you have built, configured, or solved.
+Brief 2--3 sentence summary of who you are, the role you are targeting, and your core strengths. Use selective \textbf{bolding on 3--5 key terms} matching the target stack, and mention one or two concrete things you built, configured, or solved.
 }
 
+
+%-----------EDUCATION-----------
+
+\section{Education}
+
+\resumeSubHeadingListStart
+\vspace{0.5pt}
+\item \makebox[\textwidth]{\textbf{University Name}\hfill{\color{dark-grey}\small\textit{Expected Graduation: YYYY}}} \\[-1pt]
+\textup{Degree Title (e.g., B.Sc. in Computer Science)}
+
+\resumeSubHeadingListEnd
 
 %-----------EXPERIENCE-----------
 
@@ -155,65 +164,20 @@ you have built, configured, or solved.
 \resumeSubHeadingListStart
 
 \resumeProjectHeading
-{\makebox[\textwidth]{\textbf{Role / Program / Training Title}\hfill{\color{gray}\textit{Month YYYY -- Month YYYY}}}}{}
+{\makebox[\textwidth]{\textbf{Role / Program / Training Title}\hfill{\color{dark-grey}\small\textit{Month YYYY -- Month YYYY}}}}{}
 \resumeItemListStart
     \resumeItem{Action verb + tool or artifact + what you built, fixed, or configured.}
     \resumeItem{Second bullet with concrete technical detail or real outcome (do not invent metrics).}
 \resumeItemListEnd
 
 \resumeProjectHeading
-{\makebox[\textwidth]{\textbf{Another Role / Internship / Training}\hfill{\color{gray}\textit{Month YYYY -- Month YYYY}}}}{}
+{\makebox[\textwidth]{\textbf{Another Role / Internship / Training}\hfill{\color{dark-grey}\small\textit{Month YYYY -- Month YYYY}}}}{}
 \resumeItemListStart
     \resumeItem{Describe the main system, feature, or lab environment you worked on and the stack used.}
     \resumeItem{Highlight a problem you debugged, automated, or collaborated on with a team.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
-
-%-----------TECHNICAL SKILLS-----------
-
-\section{Technical Skills}
-
-\vspace{3pt}
-
-\noindent
-\begin{minipage}[t]{0.48\textwidth}
-
-    \textbf{Category 1 (e.g., Languages)}\\
-    Language 1, Language 2, Language 3
-
-    \vspace{6pt}
-
-    \textbf{Category 2 (e.g., Frameworks)}\\
-    Framework 1, Framework 2, Framework 3
-
-    \vspace{6pt}
-
-    \textbf{Category 3 (e.g., Cloud / DevOps)}\\
-    Tool 1, Tool 2, Tool 3
-
-    \vspace{6pt}
-
-\end{minipage}
-\hfill
-\begin{minipage}[t]{0.48\textwidth}
-
-    \textbf{Category 4 (e.g., Databases)}\\
-    Database 1, Database 2
-
-    \vspace{6pt}
-
-    \textbf{Category 5 (e.g., Tools \& VCS)}\\
-    Git, GitHub, Tool 3, Tool 4
-
-    \vspace{6pt}
-
-    \textbf{Category 6 (e.g., Concepts)}\\
-    Concept 1, Concept 2, Concept 3
-
-\end{minipage}
-
-\vspace{4pt}
 
 %-----------PROJECTS-----------
 
@@ -222,76 +186,63 @@ you have built, configured, or solved.
 \resumeSubHeadingListStart
 \resumeProjectHeading
 {{\textbf{Project Name 1}}
-{\color{gray}\small\ \href{https://github.com/your-username/project-1}{\textls[150]-- \textls[100]GitHub}}}
+{\color{link-blue}\small\ \href{https://github.com/your-username/project-1}{-- GitHub}}}
 {}
 \resumeItemListStart
-    \resumeItem{Built [what it is] using [tech stack]. Solved [specific problem] by [how you implemented it].}
+    \resumeItem{Built [what it is] using \textbf{[tech stack]}. Solved [specific problem] by [how you implemented it].}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {{\textbf{Project Name 2}}
-{\color{gray}\small\ \href{https://github.com/your-username/project-2}{\textls[150]-- \textls[100]GitHub}}}
+{\color{link-blue}\small\ \href{https://github.com/your-username/project-2}{-- GitHub}}}
 {}
 \resumeItemListStart
-    \resumeItem{Developed [feature or tool] with [technologies], covering [key technical detail].}
+    \resumeItem{Developed [feature or tool] with \textbf{[technologies]}, covering [key technical detail].}
 \resumeItemListEnd
 
 \resumeProjectHeading
 {{\textbf{Project Name 3}}
-{\color{gray}\small\ \href{https://github.com/your-username/project-3}{\textls[150]-- \textls[100]GitHub}}}
+{\color{link-blue}\small\ \href{https://github.com/your-username/project-3}{-- GitHub}}}
 {}
 \resumeItemListStart
-    \resumeItem{Created [project description] and implemented [testing, deployment, or core workflow].}
+    \resumeItem{Created [project description] and implemented \textbf{[testing, deployment, or core workflow]}.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
 
+%-----------TECHNICAL SKILLS-----------
+
+\section{Technical Skills}
+\vspace{2pt}
+{\small
+\begin{itemize}[leftmargin=0in, label={}, itemsep=0.5pt, parsep=0pt, topsep=0pt]
+    \item \textbf{Category 1 (e.g., Languages):} Language 1, Language 2, Language 3
+    \item \textbf{Category 2 (e.g., Frameworks):} Framework 1, Framework 2, Framework 3
+    \item \textbf{Category 3 (e.g., Cloud / DevOps):} Tool 1, Tool 2, Tool 3
+    \item \textbf{Category 4 (e.g., Databases):} Database 1, Database 2
+    \item \textbf{Category 5 (e.g., Tools \& VCS):} Git, GitHub, Tool 3, Tool 4
+    \item \textbf{Category 6 (e.g., Concepts):} Concept 1, Concept 2, Concept 3
+\end{itemize}
+}
+
 %-----------CERTIFICATIONS & TRAINING-----------
 
 \section{Certifications \& Training}
-
-\resumeItemListStart
-  \setlength{\itemsep}{-3pt}\setlength{\parsep}{0pt}
-    \resumeItem{
-    \textbf{Certification or Training Name 1 -- Issuer}
-    {\color{gray}\small\ \href{https://example.com/credential-1}{\textls[150]-- Credential}}
-    }
-    \resumeItem{
-    \textbf{Certification or Training Name 2 -- Issuer}
-    {\color{gray}\small\ \href{https://example.com/credential-2}{\textls[150]-- Credential}}
-    }
-    \resumeItem{
-    \textbf{Certification or Training Name 3 -- Issuer}
-    {\color{gray}\small\ \href{https://example.com/credential-3}{\textls[150]-- Credential}}
-    }
-\resumeItemListEnd
+\setlength{\multicolsep}{2pt}
+\begin{multicols}{2}
+\begin{itemize}[leftmargin=1em, itemsep=1pt, topsep=0pt, parsep=0pt]
+    \resumeItem{\textbf{Certification 1 -- Issuer} {\color{link-blue}\href{https://example.com/credential-1}{-- Credential}}}
+    \resumeItem{\textbf{Certification 2 -- Issuer} {\color{link-blue}\href{https://example.com/credential-2}{-- Credential}}}
+    \resumeItem{\textbf{Certification 3 -- Issuer} {\color{link-blue}\href{https://example.com/credential-3}{-- Credential}}}
+    \resumeItem{\textbf{Certification 4 -- Issuer} {\color{link-blue}\href{https://example.com/credential-4}{-- Credential}}}
+\end{itemize}
+\end{multicols}
 
 %-----------LANGUAGES-----------
 
 \section{Languages}
 \vspace{2pt}
-\begin{itemize}[leftmargin=0in, label={}]
-    \small{\item{
-        \begin{tabular}{@{}ll}
-            \textbf{Language 1} & : Native proficiency \\[4pt]
-            \textbf{Language 2} & : Fluent (e.g., B2 / C1) \\[4pt]
-            \textbf{Language 3} & : Basic (e.g., A2) \\
-        \end{tabular}
-    }}
-\end{itemize}
-
-
-%-----------EDUCATION-----------
-
-\section{Education}
-
-\resumeSubHeadingListStart
-
-\resumeSubheading
-    {University Name}{Expected Graduation: YYYY}
-    {\textup{Degree Title (e.g., B.Sc. in Computer Science)}}{}
-
-\resumeSubHeadingListEnd
+{\small \textbf{Language 1:} Native proficiency \enspace \textbar \enspace \textbf{Language 2:} Fluent (e.g., B2 / C1) \enspace \textbar \enspace \textbf{Language 3:} Basic (e.g., A2)}
 
 %-----------VOLUNTEERING-----------
 

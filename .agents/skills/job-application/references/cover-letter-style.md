@@ -10,6 +10,10 @@ Read this before writing the cover letter. It works for any software track (back
 
 ## Structure
 
+0. **Audience check (`In-House` vs. `Agency`).**
+   - **In-House Recruiter / direct company:** highlight one honest reason for this company, communication/teamwork proof, and long-term learning fit.
+   - **Recruitment Agency:** keep it shorter and sharper, lead with the exact skill match, concrete quick wins, and current availability.
+
 1. **Salutation.** Use the contact person's name if the posting gives it. Otherwise `Dear <Company> Hiring Team`. Never `Dear Sir or Madam`.
 2. **Opening (3 to 5 lines).** First sentence names the role and the company and gives a real motivation taken from the posting. Do not open with "Hereby I am applying" or a bare "I am applying for". Example shape: "I want to join <Company> as a <Role> because <reason from the posting>."
 3. **Main part (about 8 lines).** The two or three posting requirements the CV matches best. Each one: what was done, with which tool or technology, and what it shows. Soft skills (teamwork, organization) only with evidence, for example a volunteering role, student club, or team project.
@@ -40,4 +44,4 @@ Before writing, list:
 
 ## Why every sentence must be defensible
 
-An AI draft does not know the user. Each claim must be something the user can explain in an interview, which is why the skill outputs likely interview questions at Gate 2.
+An AI draft does not know the user. Each claim must be something the user can explain in an interview (including **STAR-L**: Situation, Task, Action, Result, and **Learning** -- what the candidate learned or would do differently), which is why the skill outputs likely interview questions at Gate 2.
